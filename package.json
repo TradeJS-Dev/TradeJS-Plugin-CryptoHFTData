@@ -1,6 +1,6 @@
 {
   "name": "@tradejs/plugin-cryptohftdata",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Read CryptoHFTData Bybit USDT archives for TradeJS and Codex. Project closed 15-minute open interest observations and one-hour changes.",
   "type": "module",
   "packageManager": "yarn@4.13.0",

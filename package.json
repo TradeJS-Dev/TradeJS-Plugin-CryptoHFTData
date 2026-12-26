@@ -1,0 +1,75 @@
+{
+  "name": "@tradejs/plugin-cryptohftdata",
+  "version": "0.1.0",
+  "description": "Read CryptoHFTData Bybit USDT archives for TradeJS and Codex. Project closed 15-minute open interest observations and one-hour changes.",
+  "type": "module",
+  "packageManager": "yarn@4.13.0",
+  "engines": {
+    "node": "24.x"
+  },
+  "keywords": [
+    "tradejs",
+    "bybit",
+    "cryptohftdata",
+    "open-interest",
+    "perpetuals",
+    "parquet",
+    "codex",
+    "mcp"
+  ],
+  "homepage": "https://tradejs.dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TradeJS-Dev/TradeJS-Plugin-CryptoHFTData.git"
+  },
+  "bugs": {
+    "url": "https://github.com/TradeJS-Dev/TradeJS-Plugin-CryptoHFTData/issues"
+  },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.ru.md",
+    "codex"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "sideEffects": false,
+  "devDependencies": {
+    "@tradejs/types": "^3.1.30",
+    "@types/node": "^24",
+    "prettier": "^3.6.2",
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.2"
+  },
+  "scripts": {
+    "build": "tsup",
+    "format:check": "prettier --check .",
+    "test": "node --test test/*.test.mjs",
+    "typecheck": "tsc -p ./tsconfig.json --noEmit",
+    "checks": "yarn format:check && yarn typecheck && yarn build && yarn test",
+    "prettify": "prettier --write .",
+    "prepack": "yarn build"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "license": "MIT",
+  "author": "aleksnick (https://github.com/aleksnick)",
+  "peerDependencies": {
+    "@tradejs/types": "^3.1.30"
+  },
+  "prettier": {
+    "singleQuote": true
+  },
+  "dependencies": {
+    "hyparquet": "1.35.3"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "cryptohftdata",
+  "version": "0.1.2",
+  "description": "Historical Bybit USDT market data via the public CryptoHFTData archive and local cache.",
+  "homepage": "https://www.cryptohftdata.com/exchanges/bybit",
+  "keywords": ["bybit", "open-interest", "cryptohftdata", "perpetuals"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "CryptoHFTData",
+        "shortDescription": "Bybit USDT market history",
+        "longDescription": "Historical Bybit USDT market data via the public CryptoHFTData archive and local cache.",
+        "developerName": "TradeJS",
+        "category": "Data & Analytics",
+        "brandColor": "#156658",
+        "defaultPrompt": [
+          "Покажи изменение OI CAKEUSDT к 12:00 UTC 30 августа 2026 года.",
+          "Сравни объём агрессивных покупок и продаж BTCUSDT за час с 12:00 UTC 2 сентября 2026 года."
+        ]
+      }
+    }
+  }
+}

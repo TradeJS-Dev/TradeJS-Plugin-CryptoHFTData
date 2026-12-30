@@ -4,6 +4,10 @@
 
 Inspect historical Bybit linear USDT markets with a TradeJS data provider and a local Codex plugin. Both read public CryptoHFTData hourly Parquet files. No API key, account data, trading actions or background jobs are required. The package contains code and a synthetic test fixture in the repository. Downloaded market data stays local.
 
+> **[Trading risks](https://docs.tradejs.dev/introduction/trading-risks)**
+>
+> Data can be delayed or incomplete. The data and examples do not constitute investment advice. Trading can result in losses.
+
 ## TradeJS
 
 Use Node.js 24 and a TradeJS host supporting `dataProviders` and discrete feature datasets. Install `npm install --save-exact @tradejs/plugin-cryptohftdata`. Register the package in your existing `tradejs.config.ts` alongside other providers.
